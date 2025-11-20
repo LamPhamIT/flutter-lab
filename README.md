@@ -12,17 +12,17 @@
 ## 📝 Giới thiệu
 
 Repo này chứa **10 mini project Flutter**, mỗi project tập trung vào một kỹ năng quan trọng:
-- 🎨 **UI Layout** - Column, Row, Card, Avatar
-- 📦 **State Management** - Provider, ChangeNotifier
-- 🌐 **REST API** - HTTP requests, JSON parsing
-- 💾 **Local Database** - SQLite persistence
-- 📸 **Native Features** - Camera, Permissions
-- 🔔 **Notifications** - Local scheduled notifications
-- 🔥 **Firebase** - Authentication, Firestore
+- **UI Layout** - Column, Row, Card, Avatar
+- **State Management** - Provider, ChangeNotifier
+  **REST API** - HTTP requests, JSON parsing
+- **Local Database** - SQLite persistence
+- **Native Features** - Camera, Permissions
+- **Notifications** - Local scheduled notifications
+- **Firebase** - Authentication, Firestore
 
 ---
 
-## 📚 Mục lục
+##  Mục lục
 
 - [Giới thiệu](#-giới-thiệu)
 - [Cấu trúc dự án](#-cấu-trúc-dự-án)
@@ -34,7 +34,7 @@ Repo này chứa **10 mini project Flutter**, mỗi project tập trung vào m�
 
 ---
 
-## 🗂 Cấu trúc dự án
+## Cấu trúc dự án
 
 ```
 flutter-exercise/
@@ -118,8 +118,8 @@ dependencies:
 ### 1️⃣ Clone repository
 
 ```bash
-git clone https://github.com/hunghung3012/flutter-exercise.git
-cd flutter-exercise
+git clone https://github.com/lamphamit/flutter-lab.git
+cd flutter-lab
 ```
 
 ### 2️⃣ Cài đặt dependencies
@@ -535,14 +535,6 @@ flutter run
 ## 📄 License
 
 MIT License - Tự do sử dụng cho mục đích học tập và thương mại.
-
----
-
-## 👨‍💻 Author
-
-**Võ Nhật Hưng**
-- GitHub: [@hunghung3012](https://github.com/hunghung3012)
-- Email: hungvn.22it@vku.udn.vn
 
 ---
 
